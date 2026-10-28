@@ -4,8 +4,8 @@ Bazı devreler seri/paralel birleştirmeyle sadeleşmez. En bilinen örneği **W
 
 Ayrı bir yöntem olarak seçilmez; program gerektiğinde kendiliğinden kullanır:
 
-- **[Thevenin ve Norton](Yontem-Thevenin-ve-Norton):** Rth bulunurken seri/paralel adımları tıkanırsa.
-- **[Kaynak Dönüşümü](Yontem-Kaynak-Donusumu):** Başka dönüşüm adımı kalmadığında, kaynak içermeyen dirençli üçgen ya da yıldız için.
+- **[Thevenin ve Norton](Thevenin-ve-Norton):** Rth bulunurken seri/paralel adımları tıkanırsa.
+- **[Kaynak Dönüşümü](Kaynak-Dönüşümü):** Başka dönüşüm adımı kalmadığında, kaynak içermeyen dirençli üçgen ya da yıldız için.
 
 ## Formüller
 
@@ -35,6 +35,6 @@ Anlatımda önce hangi üç direncin üçgen bağlı olduğu söylenir, sonra he
 
 ## İlgili sayfalar
 
-- [Thevenin ve Norton](Yontem-Thevenin-ve-Norton)
-- [Kaynak Dönüşümü](Yontem-Kaynak-Donusumu)
-- [Başlarken](Baslarken) (Wheatstone köprüsü örneği)
+- [Thevenin ve Norton](Thevenin-ve-Norton)
+- [Kaynak Dönüşümü](Kaynak-Dönüşümü)
+- [Başlarken](Başlarken) (Wheatstone köprüsü örneği)

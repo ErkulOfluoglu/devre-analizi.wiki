@@ -58,6 +58,6 @@ Alıştırma modu açıkken **Yazdır / PDF** (Ctrl+P) bir **alıştırma yapra�
 
 ## İlgili sayfalar
 
-- [Elemanlar ve Çizim](Elemanlar-ve-Cizim) (değer yazımı)
-- [Yapay Zekâ Yardımcısı](Yapay-Zeka-Yardimcisi)
-- [Sıkça Sorulan Sorular](SSS)
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim) (değer yazımı)
+- [Yapay Zekâ Yardımcısı](Yapay-Zekâ-Yardımcısı)
+- [Sıkça Sorulan Sorular](Sıkça-Sorulan-Sorular)

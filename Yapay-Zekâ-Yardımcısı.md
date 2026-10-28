@@ -49,5 +49,5 @@ Ollama (MIT) ve Gemma 4 (Apache 2.0) programla birlikte dağıtılmaz; kurarsan�
 
 ## İlgili sayfalar
 
-- [Alıştırma Modu](Alistirma-Modu)
-- [Sıkça Sorulan Sorular](SSS)
+- [Alıştırma Modu](Alıştırma-Modu)
+- [Sıkça Sorulan Sorular](Sıkça-Sorulan-Sorular)

@@ -23,6 +23,6 @@ Doğrusal bir devrede birden fazla bağımsız kaynağın oluşturduğu gerilim 
 
 ## İlgili sayfalar
 
-- [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri)
-- [Millman](Yontem-Millman)
-- [Alıştırma Modu](Alistirma-Modu)
+- [Düğüm Gerilimleri](Düğüm-Gerilimleri)
+- [Millman](Millman)
+- [Alıştırma Modu](Alıştırma-Modu)

@@ -61,7 +61,7 @@ Bağımlı kaynaklar Düğüm Gerilimleri, Çevre Akımları, Thevenin/Norton ve
 
 ## Anahtarlar
 
-Anahtarlar [Geçici Durum](Yontem-Gecici-Durum) yöntemi içindir. Her anahtarın yanında "t = 0" yazar.
+Anahtarlar [Geçici Durum](Geçici-Durum) yöntemi içindir. Her anahtarın yanında "t = 0" yazar.
 
 - **Anahtar (NO, normalde açık):** t < 0 açık, t ≥ 0 kapalı.
 - **Anahtar (NC, normalde kapalı):** t < 0 kapalı, t ≥ 0 açık. Türünü çift tıklayıp seçersiniz.
@@ -90,7 +90,7 @@ Bir telin ortasından yeni bir tel başlatabilirsiniz; orada bir bağlantı nokt
 - **Yakınlaştırma:** Ctrl + fare tekerleği, Ctrl++ / Ctrl+−, Ctrl+0 (%100). Çizim alanının üstündeki düğmeler de aynı işi yapar.
 - **Kaydırma:** Fare tekerleğine basılı tutarak ya da **Boşluk** tuşuna basılıyken sol tuşla sürükleyerek.
 
-Bütün kısayolların listesi: [Klavye Kısayolları](Klavye-Kisayollari).
+Bütün kısayolların listesi: [Klavye Kısayolları](Klavye-Kısayolları).
 
 ## Toprak (GND) neden gerekli?
 
@@ -98,7 +98,7 @@ Gerilim iki nokta arasındaki farktır; programın her düğüme bir gerilim yaz
 
 ## İlgili sayfalar
 
-- [Başlarken](Baslarken)
-- [Klavye Kısayolları](Klavye-Kisayollari)
-- [Geçici Durum](Yontem-Gecici-Durum)
-- [Sıkça Sorulan Sorular](SSS)
+- [Başlarken](Başlarken)
+- [Klavye Kısayolları](Klavye-Kısayolları)
+- [Geçici Durum](Geçici-Durum)
+- [Sıkça Sorulan Sorular](Sıkça-Sorulan-Sorular)

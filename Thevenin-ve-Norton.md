@@ -14,11 +14,11 @@
 ## Program hangi adımları anlatır?
 
 1. **Devreyi Tanıyalım** ve amaç: hangi iki uç arasındaki eşdeğerin arandığı.
-2. Devrenin düğüm gerilimleri çözülür (**Bilinen Düğüm Gerilimleri**, **Düğüm Denklemleri**, **Denklemlerin Çözümü**, **Eleman Akımları**); bkz. [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri).
+2. Devrenin düğüm gerilimleri çözülür (**Bilinen Düğüm Gerilimleri**, **Düğüm Denklemleri**, **Denklemlerin Çözümü**, **Eleman Akımları**); bkz. [Düğüm Gerilimleri](Düğüm-Gerilimleri).
 3. **1. Adım — Vth (Açık Devre Gerilimi)**, Norton'da **1. Adım — In (Kısa Devre Akımı)**.
 4. **2. Adım — Rth (Eşdeğer Direnç)**, Norton'da **Rn**:
    - Bağımsız kaynaklar sıfırlanır (gerilim kaynağı → kısa devre, akım kaynağı → açık devre) ve uçlardan bakan direnç **seri/paralel** adımlarıyla bulunur.
-   - Seri/paralele inmeyen köprülerde program **Δ–Y dönüşümü** kullanır; bkz. [Δ–Y Dönüşümü](Delta-Yildiz-Donusumu).
+   - Seri/paralele inmeyen köprülerde program **Δ–Y dönüşümü** kullanır; bkz. [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü).
    - Devrede **bağımlı kaynak** varsa bağımlı kaynak sıfırlanmaz; Rth = Vth / In ile bulunur. Bağımsız kaynak yoksa (Vth = In = 0) uçlara 1 V'luk **test kaynağı** bağlanır ve Rth = V_test / I_test olur.
 5. **Thevenin (Norton) Eşdeğer Devresi**
 6. **Maksimum Güç Transferi** (Thevenin'de): Yük direnci RL = Rth seçilirse yüke aktarılan güç en büyük olur: Pmax = Vth² / (4·Rth). AC'de yük, Zth'nin eşleniği seçilir (ZL = Zth*).
@@ -27,10 +27,10 @@
 ## İpuçları
 
 - Terminal seçmeyi unutmayın; seçilen iki düğüm arasındaki eşdeğer hesaplanır.
-- Eşdeğer devreyi aynı sonucu veren [Kaynak Dönüşümü](Yontem-Kaynak-Donusumu) yöntemiyle de bulabilirsiniz.
+- Eşdeğer devreyi aynı sonucu veren [Kaynak Dönüşümü](Kaynak-Dönüşümü) yöntemiyle de bulabilirsiniz.
 
 ## İlgili sayfalar
 
-- [Δ–Y Dönüşümü](Delta-Yildiz-Donusumu)
-- [Kaynak Dönüşümü](Yontem-Kaynak-Donusumu)
-- [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri)
+- [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü)
+- [Kaynak Dönüşümü](Kaynak-Dönüşümü)
+- [Düğüm Gerilimleri](Düğüm-Gerilimleri)

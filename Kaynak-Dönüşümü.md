@@ -15,7 +15,7 @@ Sağ panelden **Kaynak Dönüşümü**'nü seçin, **+ terminal** ve **− termi
 | Paralel dirençler | R = R₁·R₂ / (R₁ + R₂). Paralel akım kaynakları toplanır (ters yönlü olan çıkarılır). |
 | Seri dirençler | Toplanır. Seri gerilim kaynakları kutuplarına göre toplanır. |
 | Akım kaynağına seri eleman | Akımı değiştirmez, çıkarılır. Boşta kalan ya da iki ucu aynı düğümde olan eleman da çıkarılır. |
-| Hiçbir adım kalmadıysa | Kaynak içermeyen dirençli üçgen yıldıza (Δ→Y), gerekirse yıldız üçgene (Y→Δ) çevrilir. Bkz. [Δ–Y Dönüşümü](Delta-Yildiz-Donusumu). |
+| Hiçbir adım kalmadıysa | Kaynak içermeyen dirençli üçgen yıldıza (Δ→Y), gerekirse yıldız üçgene (Y→Δ) çevrilir. Bkz. [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü). |
 
 ## Program hangi adımları anlatır?
 
@@ -28,10 +28,10 @@ Bulunan Vth ve Rth, çözücünün Thevenin sonucuyla karşılaştırılır.
 
 ## Uygulanamadığında
 
-Devrede bağımlı kaynak ya da AC kaynak varsa, ya da devre bu adımlarla uçlara kadar sadeleştirilemiyorsa (ör. kaynağı üçgenin içinde kalan bir köprü) program sebebini söyler ve çözümü [Thevenin](Yontem-Thevenin-ve-Norton) adımlarıyla anlatır.
+Devrede bağımlı kaynak ya da AC kaynak varsa, ya da devre bu adımlarla uçlara kadar sadeleştirilemiyorsa (ör. kaynağı üçgenin içinde kalan bir köprü) program sebebini söyler ve çözümü [Thevenin](Thevenin-ve-Norton) adımlarıyla anlatır.
 
 ## İlgili sayfalar
 
-- [Thevenin ve Norton](Yontem-Thevenin-ve-Norton)
-- [Δ–Y Dönüşümü](Delta-Yildiz-Donusumu)
-- [Millman](Yontem-Millman)
+- [Thevenin ve Norton](Thevenin-ve-Norton)
+- [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü)
+- [Millman](Millman)

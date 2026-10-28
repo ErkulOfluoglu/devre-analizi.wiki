@@ -6,7 +6,7 @@
 
 Python ya da başka bir program kurmanız gerekmez; her şey kurulum dosyasının içindedir. Önceki bir sürüm kuruluysa üzerine kurulur; kaydettiğiniz devreler ve ayarlarınız korunur.
 
-> **"Windows kişisel bilgisayarınızı korudu" uyarısı çıkarsa:** Program ücretsiz olduğu için pahalı bir dijital imza sertifikasıyla imzalanmamıştır; Windows bu yüzden uyarır. **Ek bilgi → Yine de çalıştır**'a basabilirsiniz. Dosyanın değiştirilmediğinden emin olmak isterseniz sürüm notlarındaki SHA-256 koduyla karşılaştırabilirsiniz (bkz. [SSS](SSS)).
+> **"Windows kişisel bilgisayarınızı korudu" uyarısı çıkarsa:** Program ücretsiz olduğu için pahalı bir dijital imza sertifikasıyla imzalanmamıştır; Windows bu yüzden uyarır. **Ek bilgi → Yine de çalıştır**'a basabilirsiniz. Dosyanın değiştirilmediğinden emin olmak isterseniz sürüm notlarındaki SHA-256 koduyla karşılaştırabilirsiniz (bkz. [SSS](Sıkça-Sorulan-Sorular)).
 
 **Sistem gereksinimleri:** Windows 10 veya 11 (64 bit), yaklaşık 250 MB boş disk alanı. İnternet gerekmez.
 
@@ -28,7 +28,7 @@ Python ya da başka bir program kurmanız gerekmez; her şey kurulum dosyasını
 Örnek olarak 12 V'luk bir kaynak ile 1 kΩ ve 2 kΩ'luk iki dirençten oluşan bir gerilim bölücü kuralım.
 
 1. **Elemanları yerleştirin.** Soldan **DC gerilim kaynağı**'na tıklayın; eleman farenin ucuna yapışır. Çizim alanında istediğiniz yere tıklayıp bırakın. Aynı şekilde iki **Direnç** yerleştirin. Yerleştirmeden önce **R** tuşuyla döndürebilir, **Esc** ile vazgeçebilirsiniz.
-2. **Değerleri girin.** Elemana çift tıklayın, açılan pencereye değeri yazın: kaynağa `12`, dirençlere `1k` ve `2k`. Değer yazımının ayrıntıları için [Elemanlar ve Çizim](Elemanlar-ve-Cizim) sayfasına bakın.
+2. **Değerleri girin.** Elemana çift tıklayın, açılan pencereye değeri yazın: kaynağa `12`, dirençlere `1k` ve `2k`. Değer yazımının ayrıntıları için [Elemanlar ve Çizim](Elemanlar-ve-Çizim) sayfasına bakın.
 3. **Telleri çizin.** Bir elemanın **ucuna** tıklayın, sonra bağlanacak uca tıklayın. Yolda boş bir yere tıklarsanız tel orada köşe yapar.
 4. **Toprak (GND) ekleyin.** Gerilimler toprağa göre ölçülür; toprak eklenmezse program uyarır.
 5. **Yöntemi seçip çözün.** Sağ panelden yöntemi seçin (ör. **Düğüm Gerilimleri**) ve **Çöz**'e ya da **F5**'e basın.
@@ -64,7 +64,7 @@ Kendiniz çizmeden denemek için sol alttaki **Örnek devreler** düğmesine bas
 
 ## İlgili sayfalar
 
-- [Elemanlar ve Çizim](Elemanlar-ve-Cizim)
-- [Klavye Kısayolları](Klavye-Kisayollari)
-- [Alıştırma Modu](Alistirma-Modu)
-- [Sıkça Sorulan Sorular](SSS)
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim)
+- [Klavye Kısayolları](Klavye-Kısayolları)
+- [Alıştırma Modu](Alıştırma-Modu)
+- [Sıkça Sorulan Sorular](Sıkça-Sorulan-Sorular)

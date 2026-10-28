@@ -8,25 +8,25 @@
 
 | Ne yapmak istiyorsunuz? | Okuyun |
 |---|---|
-| Programı kurup ilk devremi çözmek | [Başlarken](Baslarken) |
-| Elemanları, değer yazımını, tel çizmeyi öğrenmek | [Elemanlar ve Çizim](Elemanlar-ve-Cizim) |
-| Daha hızlı çalışmak | [Klavye Kısayolları](Klavye-Kisayollari) |
-| Kendimi sınamak, sınıfa soru vermek | [Alıştırma Modu](Alistirma-Modu) |
-| Takıldığım yeri sormak | [Yapay Zekâ Yardımcısı](Yapay-Zeka-Yardimcisi) |
-| Bir sorunun cevabını aramak | [Sıkça Sorulan Sorular](SSS) |
+| Programı kurup ilk devremi çözmek | [Başlarken](Başlarken) |
+| Elemanları, değer yazımını, tel çizmeyi öğrenmek | [Elemanlar ve Çizim](Elemanlar-ve-Çizim) |
+| Daha hızlı çalışmak | [Klavye Kısayolları](Klavye-Kısayolları) |
+| Kendimi sınamak, sınıfa soru vermek | [Alıştırma Modu](Alıştırma-Modu) |
+| Takıldığım yeri sormak | [Yapay Zekâ Yardımcısı](Yapay-Zekâ-Yardımcısı) |
+| Bir sorunun cevabını aramak | [Sıkça Sorulan Sorular](Sıkça-Sorulan-Sorular) |
 
 ## Çözüm yöntemleri
 
 | Yöntem | Ne bulursunuz? |
 |---|---|
-| [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri) | Bütün düğüm gerilimleri ve eleman akımları; bağımlı kaynaklar, Cramer kuralı |
-| [Çevre Akımları](Yontem-Cevre-Akimlari) | Göz (çevre) akımları ve eleman akımları |
-| [Thevenin ve Norton](Yontem-Thevenin-ve-Norton) | İki uç arasındaki eşdeğer devre, maksimum güç aktarımı |
-| [Süperpozisyon](Yontem-Superpozisyon) | Her kaynağın ayrı katkısı ve toplamı; farklı frekanslı AC kaynaklar |
-| [Millman](Yontem-Millman) | Paralel kollu devrelerde iki düğüm arası gerilim, tek formülle |
-| [Kaynak Dönüşümü](Yontem-Kaynak-Donusumu) | Gerilim ⇄ akım kaynağı dönüşümleriyle sadeleştirme |
-| [Δ–Y Dönüşümü](Delta-Yildiz-Donusumu) | Köprü gibi seri/paralele inmeyen devrelerde eşdeğer direnç |
-| [Geçici Durum](Yontem-Gecici-Durum) | Anahtarlı RC/RL devrelerinde τ, x(t), τ tablosu, enerji, zaman grafiği |
+| [Düğüm Gerilimleri](Düğüm-Gerilimleri) | Bütün düğüm gerilimleri ve eleman akımları; bağımlı kaynaklar, Cramer kuralı |
+| [Çevre Akımları](Çevre-Akımları) | Göz (çevre) akımları ve eleman akımları |
+| [Thevenin ve Norton](Thevenin-ve-Norton) | İki uç arasındaki eşdeğer devre, maksimum güç aktarımı |
+| [Süperpozisyon](Süperpozisyon) | Her kaynağın ayrı katkısı ve toplamı; farklı frekanslı AC kaynaklar |
+| [Millman](Millman) | Paralel kollu devrelerde iki düğüm arası gerilim, tek formülle |
+| [Kaynak Dönüşümü](Kaynak-Dönüşümü) | Gerilim ⇄ akım kaynağı dönüşümleriyle sadeleştirme |
+| [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü) | Köprü gibi seri/paralele inmeyen devrelerde eşdeğer direnç |
+| [Geçici Durum](Geçici-Durum) | Anahtarlı RC/RL devrelerinde τ, x(t), τ tablosu, enerji, zaman grafiği |
 
 DC ve AC (fazör) devreler aynı yöntemlerle çözülür; AC'de program empedansları ve fazörleri de anlatır.
 

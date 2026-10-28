@@ -11,7 +11,7 @@ Get-FileHash .\DevreAnalizi-Kurulum-1.3.1.exe
 ```
 
 ### İnternet gerekir mi?
-Hayır. Çizim, çözüm, anlatım ve alıştırma tamamen internetsiz çalışır. İnternet yalnızca yeni sürümü indirirken ve isterseniz [yapay zekâ yardımcısını](Yapay-Zeka-Yardimcisi) kurarken gerekir.
+Hayır. Çizim, çözüm, anlatım ve alıştırma tamamen internetsiz çalışır. İnternet yalnızca yeni sürümü indirirken ve isterseniz [yapay zekâ yardımcısını](Yapay-Zekâ-Yardımcısı) kurarken gerekir.
 
 ### Okul bilgisayarına kurabilir miyim?
 Evet. Kurulum **yönetici izni istemez**; yalnızca sizin kullanıcı hesabınıza kurulur.
@@ -38,7 +38,7 @@ Hayır. Akımın yanında okuduğu yön yazar, ör. "2 mA (1→2)": akım düğ�
 Büyük **M** mega (1 000 000), küçük **m** mili (0,001) demektir. 1 MΩ için `1M` ya da `1meg`, 1 mA için `1m` yazın.
 
 ### Kondansatöre "100" yazdım, 100 F mı oldu?
-Hayır. Kondansatörün değer kutusu **µF** cinsindendir; `100` = 100 µF. Bobinin kutusu **mH** cinsindendir. Önek yazarsanız (`100n`, `47m`) program kendisi çevirir. Bkz. [Elemanlar ve Çizim](Elemanlar-ve-Cizim#değer-nasıl-yazılır).
+Hayır. Kondansatörün değer kutusu **µF** cinsindendir; `100` = 100 µF. Bobinin kutusu **mH** cinsindendir. Önek yazarsanız (`100n`, `47m`) program kendisi çevirir. Bkz. [Elemanlar ve Çizim](Elemanlar-ve-Çizim#değer-nasıl-yazılır).
 
 ### Kitapta gerilim "U" ile yazılıyor, programda "V".
 İkisi aynı büyüklüktür (U = V). Program V kullanır; geçici durum anlatımında kitaplardaki U gösterimi de hatırlatılır.
@@ -65,6 +65,6 @@ Hayır. Program internete bağlanmaz; reklam, hesap ve takip yoktur.
 
 ## İlgili sayfalar
 
-- [Başlarken](Baslarken)
-- [Elemanlar ve Çizim](Elemanlar-ve-Cizim)
-- [Alıştırma Modu](Alistirma-Modu)
+- [Başlarken](Başlarken)
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim)
+- [Alıştırma Modu](Alıştırma-Modu)

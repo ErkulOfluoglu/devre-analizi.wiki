@@ -57,5 +57,5 @@ Program içinde **?** düğmesinden de kısayol listesini açabilirsiniz.
 
 ## İlgili sayfalar
 
-- [Elemanlar ve Çizim](Elemanlar-ve-Cizim)
-- [Başlarken](Baslarken)
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim)
+- [Başlarken](Başlarken)

@@ -1,24 +1,24 @@
 **[Devre Analizi](Home)**
 
 **Başlangıç**
-- [Başlarken](Baslarken)
-- [Elemanlar ve Çizim](Elemanlar-ve-Cizim)
-- [Klavye Kısayolları](Klavye-Kisayollari)
+- [Başlarken](Başlarken)
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim)
+- [Klavye Kısayolları](Klavye-Kısayolları)
 
 **Yöntemler**
-- [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri)
-- [Çevre Akımları](Yontem-Cevre-Akimlari)
-- [Thevenin ve Norton](Yontem-Thevenin-ve-Norton)
-- [Süperpozisyon](Yontem-Superpozisyon)
-- [Millman](Yontem-Millman)
-- [Kaynak Dönüşümü](Yontem-Kaynak-Donusumu)
-- [Δ–Y Dönüşümü](Delta-Yildiz-Donusumu)
-- [Geçici Durum](Yontem-Gecici-Durum)
+- [Düğüm Gerilimleri](Düğüm-Gerilimleri)
+- [Çevre Akımları](Çevre-Akımları)
+- [Thevenin ve Norton](Thevenin-ve-Norton)
+- [Süperpozisyon](Süperpozisyon)
+- [Millman](Millman)
+- [Kaynak Dönüşümü](Kaynak-Dönüşümü)
+- [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü)
+- [Geçici Durum](Geçici-Durum)
 
 **Öğrenme**
-- [Alıştırma Modu](Alistirma-Modu)
-- [Yapay Zekâ Yardımcısı](Yapay-Zeka-Yardimcisi)
-- [Sıkça Sorulan Sorular](SSS)
+- [Alıştırma Modu](Alıştırma-Modu)
+- [Yapay Zekâ Yardımcısı](Yapay-Zekâ-Yardımcısı)
+- [Sıkça Sorulan Sorular](Sıkça-Sorulan-Sorular)
 
 ---
 [⬇ Son sürümü indir](https://github.com/ErkulOfluoglu/devre-analizi/releases/latest)

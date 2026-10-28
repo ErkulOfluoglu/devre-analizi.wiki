@@ -5,7 +5,7 @@ Anahtarı t = 0 anında konum değiştiren **birinci dereceden** DC devrelerde (
 ## Devreyi nasıl kurarım?
 
 1. Devreyi DC kaynak, dirençler ve **tek bir kondansatör ya da tek bir bobin** ile çizin.
-2. Soldaki **Anahtarlar** grubundan bir **Anahtar** (kapanan/açılan) ya da **İki konumlu anahtar** ekleyin. Ayrıntılar: [Elemanlar ve Çizim](Elemanlar-ve-Cizim#anahtarlar).
+2. Soldaki **Anahtarlar** grubundan bir **Anahtar** (kapanan/açılan) ya da **İki konumlu anahtar** ekleyin. Ayrıntılar: [Elemanlar ve Çizim](Elemanlar-ve-Çizim#anahtarlar).
 3. Sağ panelden **Geçici Durum (Anahtar)** yöntemini seçip **Çöz**'e basın.
 
 ## Program hangi adımları anlatır?
@@ -20,7 +20,7 @@ x(t) = x(∞) + [x(0) − x(∞)] · e^(−t/τ)        (t ≥ 0)
 2. **t = 0⁻ Anı (Anahtar Değişmeden Önce):** Devre uzun süredir bu konumda olduğu için DC kararlı hâldedir: **kondansatör açık devre, bobin kısa devre** kabul edilir. V_C(0⁻) ya da I_L(0⁻) bulunur.
 3. **Süreklilik: t = 0⁺ Anı:** Kondansatör gerilimi ve bobin akımı bir anda değişemez: V_C(0⁺) = V_C(0⁻), I_L(0⁺) = I_L(0⁻). Kondansatör akımı ve bobin gerilimi ise sıçrayabilir; t = 0⁺ değerleri hesaplanır.
 4. **t → ∞ (Yeni Kararlı Hâl):** Anahtarın yeni konumunda devre yeniden kararlı hâle gelir; kondansatör yine açık, bobin yine kısa devredir. V_C(∞) ya da I_L(∞) bulunur.
-5. **Zaman Sabitesi τ:** Kondansatörün ya da bobinin uçlarından bakılan direnç **R_th** bulunur (bağımsız kaynaklar sıfırlanır; seri/paralel, gerekirse [Δ–Y](Delta-Yildiz-Donusumu) adımlarıyla). Sonra **τ = R_th · C** ya da **τ = L / R_th**.
+5. **Zaman Sabitesi τ:** Kondansatörün ya da bobinin uçlarından bakılan direnç **R_th** bulunur (bağımsız kaynaklar sıfırlanır; seri/paralel, gerekirse [Δ–Y](Üçgen-Yıldız-Dönüşümü) adımlarıyla). Sonra **τ = R_th · C** ya da **τ = L / R_th**.
 6. **Zamana Bağlı İfade:** Sayılar formüle konur. Kitaptaki kısa biçimler de gösterilir: boştan dolmada x(t) = x(∞)·(1 − e^(−t/τ)), boşalmada x(t) = x(0)·e^(−t/τ). Kondansatör akımı ya da bobin gerilimi de aynı τ ile yazılır.
 7. **τ Tablosu:** Değişimin ne kadarının tamamlandığı:
 
@@ -55,10 +55,10 @@ Program bu durumlarda sebebi söyler ve devreyi anahtarların **t > 0 konumunda*
 
 ## Alıştırma
 
-Alıştırma modunu açıp çözerseniz program τ, belirli bir andaki değer ve "ne kadar sürede … olur?" gibi sorular sorar. Bkz. [Alıştırma Modu](Alistirma-Modu).
+Alıştırma modunu açıp çözerseniz program τ, belirli bir andaki değer ve "ne kadar sürede … olur?" gibi sorular sorar. Bkz. [Alıştırma Modu](Alıştırma-Modu).
 
 ## İlgili sayfalar
 
-- [Elemanlar ve Çizim](Elemanlar-ve-Cizim) (anahtarlar)
-- [Thevenin ve Norton](Yontem-Thevenin-ve-Norton) (R_th)
-- [Δ–Y Dönüşümü](Delta-Yildiz-Donusumu)
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim) (anahtarlar)
+- [Thevenin ve Norton](Thevenin-ve-Norton) (R_th)
+- [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü)

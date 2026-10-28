@@ -27,10 +27,10 @@ Her sayı çözücünün kesin sonucuyla karşılaştırılarak yazılır.
 
 ## Uygulanamadığında
 
-Devre bu biçimde değilse (ör. üç ana düğüm kalıyorsa, kolda bağımlı kaynak ya da AC kaynak varsa) program sebebini söyler ve çözümü [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri) adımlarıyla anlatır.
+Devre bu biçimde değilse (ör. üç ana düğüm kalıyorsa, kolda bağımlı kaynak ya da AC kaynak varsa) program sebebini söyler ve çözümü [Düğüm Gerilimleri](Düğüm-Gerilimleri) adımlarıyla anlatır.
 
 ## İlgili sayfalar
 
-- [Kaynak Dönüşümü](Yontem-Kaynak-Donusumu)
-- [Süperpozisyon](Yontem-Superpozisyon)
-- [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri)
+- [Kaynak Dönüşümü](Kaynak-Dönüşümü)
+- [Süperpozisyon](Süperpozisyon)
+- [Düğüm Gerilimleri](Düğüm-Gerilimleri)

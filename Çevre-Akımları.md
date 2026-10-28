@@ -23,7 +23,7 @@ Her bağımsız göze (çevreye) bir çevre akımı atayıp Kirchhoff Gerilim Ya
 
 ## Uygulanamadığında
 
-Bazı devrelerde (ör. kapalı çevre yoksa ya da bağımlı kaynak kısıtları çevre sistemine uymuyorsa) program şu notu yazar ve çözümü [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri) adımlarıyla anlatır:
+Bazı devrelerde (ör. kapalı çevre yoksa ya da bağımlı kaynak kısıtları çevre sistemine uymuyorsa) program şu notu yazar ve çözümü [Düğüm Gerilimleri](Düğüm-Gerilimleri) adımlarıyla anlatır:
 
 > Bu devrede çevre akımları yöntemi uygulanamadı: (sebep) Aynı sonuçları veren düğüm gerilimi yöntemiyle anlatıyoruz.
 
@@ -31,6 +31,6 @@ Sonuçlar aynıdır; yalnızca anlatım yolu değişir.
 
 ## İlgili sayfalar
 
-- [Düğüm Gerilimleri](Yontem-Dugum-Gerilimleri)
-- [Süperpozisyon](Yontem-Superpozisyon)
-- [Alıştırma Modu](Alistirma-Modu)
+- [Düğüm Gerilimleri](Düğüm-Gerilimleri)
+- [Süperpozisyon](Süperpozisyon)
+- [Alıştırma Modu](Alıştırma-Modu)

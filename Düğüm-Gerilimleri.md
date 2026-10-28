@@ -33,10 +33,10 @@ Anlatımdaki her sayı, sembolik çözücünün (lcapy) kesin sonucuyla karşıl
 
 - Akımın işareti, okunan yöne göredir. "−2 mA (1→2)" ile "2 mA (2→1)" aynı şeydir.
 - Aynı iki düğüm arasına farklı değerli iki gerilim kaynağı bağlamayın; böyle bir devrenin çözümü yoktur.
-- Farklı frekanslı AC kaynaklar varsa bu yöntem tek başına yetmez; program [Süperpozisyon](Yontem-Superpozisyon) kullanmanızı önerir.
+- Farklı frekanslı AC kaynaklar varsa bu yöntem tek başına yetmez; program [Süperpozisyon](Süperpozisyon) kullanmanızı önerir.
 
 ## İlgili sayfalar
 
-- [Çevre Akımları](Yontem-Cevre-Akimlari)
-- [Thevenin ve Norton](Yontem-Thevenin-ve-Norton)
-- [Elemanlar ve Çizim](Elemanlar-ve-Cizim) (bağımlı kaynaklar)
+- [Çevre Akımları](Çevre-Akımları)
+- [Thevenin ve Norton](Thevenin-ve-Norton)
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim) (bağımlı kaynaklar)
