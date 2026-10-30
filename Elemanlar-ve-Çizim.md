@@ -20,10 +20,10 @@ Elemana tıklayın, çizim alanında yerine tıklayıp bırakın. Değerini değ
 
 ### AC kaynaklarda iki giriş modu
 
-- **Fiziksel (Genlik, Frekans, Faz):** `v(t) = Vp·sin(2πft + φ)` biçimindeki kaynak. Genlik **tepe değerdir**.
-- **Fazör (V∠θ°):** Doğrudan fazör yazılır, ör. `10∠30` ya da `8+j6`. Frekans, analiz panelinden ayrıca girilir.
+- **Fiziksel (Genlik, Frekans, Faz):** Değer, frekans ve faz ayrı kutulara yazılır.
+- **Fazör (V∠θ°):** Doğrudan fazör yazılır, ör. `10∠30` ya da `8+j6`; frekans altındaki kutudan girilir. Sağ paneldeki Frekans kutusu doluysa o kullanılır.
 
-Programda fazörler **tepe değer** ile gösterilir; etkin (RMS) değer `tepe / √2`'dir.
+Her iki modda **Değer türü** satırından sayının **etkin** mi **tepe** mi olduğunu seçersiniz; yeni kaynaklar etkin başlar. Ayrıntılar: [Etkin ve Tepe Değer](Etkin-ve-Tepe-Değer).
 
 ## Değer nasıl yazılır?
 
@@ -76,6 +76,8 @@ Anahtarlı bir devreyi başka bir yöntemle çözerseniz program, anahtarların 
 2. Gerekirse yolda boş yerlere tıklayarak köşe ekleyin. **Backspace** son köşeyi geri alır; **R** köşenin yönünü çevirir (önce yatay ya da önce dikey).
 3. Bağlanacak **uca** tıklayın. **Esc** tel çizimini iptal eder.
 
+Program teli kendiliğinden **dıştan** döndürür: tel, ucun baktığı yönden çıkar ve karşı uca dışarıdan girer. Başka yönden gitmesini isterseniz çizerken **R**'ye basın.
+
 Bir telin ortasından yeni bir tel başlatabilirsiniz; orada bir bağlantı noktası oluşur. Soldaki **Tel çiz** aracı da aynı işi yapar.
 
 ### Seçmek, taşımak, döndürmek
@@ -88,7 +90,7 @@ Bir telin ortasından yeni bir tel başlatabilirsiniz; orada bir bağlantı nokt
 
 ### Görünüm
 - **Yakınlaştırma:** Ctrl + fare tekerleği, Ctrl++ / Ctrl+−, Ctrl+0 (%100). Çizim alanının üstündeki düğmeler de aynı işi yapar.
-- **Kaydırma:** Fare tekerleğine basılı tutarak ya da **Boşluk** tuşuna basılıyken sol tuşla sürükleyerek.
+- **Kaydırma:** **Sağ tuşa** basılı tutup sürükleyerek. Fare tekerleğine basılı tutarak ya da **Boşluk** ile sol tuşla sürükleyerek de olur. Sürüklemeden sağ tıklarsanız menü açılır.
 
 Bütün kısayolların listesi: [Klavye Kısayolları](Klavye-Kısayolları).
 

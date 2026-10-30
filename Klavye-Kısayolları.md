@@ -43,6 +43,7 @@
 | **Ctrl++** / **Ctrl+−** | Yakınlaştır / uzaklaştır |
 | **Ctrl+0** | %100 yakınlaştırma |
 | Tekerleğe basılı sürükleme | Çizim alanını kaydır |
+| Sağ tuşa basılı sürükleme | Çizim alanını kaydır |
 | **Boşluk** + sol tuşla sürükleme | Çizim alanını kaydır |
 
 ## Pencereler

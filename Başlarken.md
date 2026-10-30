@@ -18,7 +18,7 @@ Python ya da başka bir program kurmanız gerekmez; her şey kurulum dosyasını
 |---|---|
 | **Sol panel** | Elemanlar (pasif elemanlar, kaynaklar, bağımlı kaynaklar, anahtarlar) ve araçlar (Aç, Kaydet, Yazdır / PDF, Tel çiz, Ölçüm probu, Netlist oluştur, Temizle). En altta **Örnek devreler** ve **Yeni soru** düğmeleri. Üstte **?** (tanıtım ve tur) ve tema düğmesi. |
 | **Orta alan** | Devreyi çizdiğiniz ızgaralı alan. Üstte geri al / yinele ve yakınlaştırma düğmeleri. |
-| **Sağ panel** | Yöntem seçimi, **Alıştırma modu** anahtarı, **Çöz** düğmesi; altında sonuç, yapay zekâ kutusu, **Anlatım** ve **Sonuçlar** sekmeleri. Panelin genişliğini aradaki çizgiyi sürükleyerek değiştirebilirsiniz. |
+| **Sağ panel** | Yöntem seçimi, AC devrelerde Frekans ve **Sonuçlar: Etkin / Tepe**, **Alıştırma modu** anahtarı, **Çöz** düğmesi; altında sonuç, yapay zekâ kutusu, **Anlatım** ve **Sonuçlar** sekmeleri. Panelin genişliğini aradaki çizgiyi sürükleyerek değiştirebilirsiniz. |
 | **Alt satır** | Durum çubuğu: son işlemin sonucu ("Çözüldü — 4 düğüm, 7 çözüm adımı" gibi). |
 
 İlk açılışta kısa bir tanıtım ve uygulama turu çıkar. İstediğiniz zaman **?** düğmesinden yeniden açabilirsiniz.

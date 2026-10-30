@@ -44,10 +44,13 @@ Hayır. Kondansatörün değer kutusu **µF** cinsindendir; `100` = 100 µF. Bob
 İkisi aynı büyüklüktür (U = V). Program V kullanır; geçici durum anlatımında kitaplardaki U gösterimi de hatırlatılır.
 
 ### AC'de değerler tepe değer mi, etkin değer mi?
-Programda fazörler **tepe değer** (Vm) ile gösterilir. Etkin (RMS) değer Vm / √2'dir. Sorunuz etkin değerle verilmişse kaynağa girerken √2 ile çarpın. Alıştırma modunda ikisini karıştırırsanız program bunu fark edip söyler.
+İkisi de olur. Kaynağa girerken **Değer türü**'nden, sonuçlar için sağ paneldeki **Sonuçlar: Etkin / Tepe** düğmesinden seçersiniz; varsayılan etkindir. Eski sürümlerde kaydedilen dosyalar tepe olarak açılır. Ayrıntılar: [Etkin ve Tepe Değer](Etkin-ve-Tepe-Değer).
+
+### Fazör modunda "frekans yok" uyarısı alıyorum.
+Artık fazör modundaki kaynak penceresinde de **Frekans** kutusu vardır (varsayılan 50 Hz). İki fazör kaynağa farklı frekans verirseniz sağ paneldeki Frekans kutusuna ortak frekansı yazın ya da kaynakları Fiziksel moda alıp Süperpozisyon seçin.
 
 ### Seçtiğim yöntem uygulanamadı diyor.
-Bazı yöntemler her devreye uymaz. Örneğin Millman tam iki ana düğüm ister, Geçici Durum tek bir kondansatör ya da bobin ister. Program bu durumda sebebini yazar ve aynı sonuçları başka bir yoldan (genellikle Düğüm Gerilimleri) anlatır. Her yöntemin sayfasında "Uygulanamadığında" bölümü vardır.
+Bazı yöntemler her devreye uymaz. Örneğin Millman tam iki ana düğüm ister, Geçici Durum tek bir kondansatör ya da bobin ister, Rezonans yalnızca seri, paralel ve seri R + paralel LC devreleri içindir. Program bu durumda sebebini yazar ve aynı sonuçları başka bir yoldan (genellikle Düğüm Gerilimleri) anlatır. Her yöntemin sayfasında "Uygulanamadığında" bölümü vardır.
 
 ### Ders kitabımdaki bir soruyu çözdürebilir miyim?
 Evet: devreyi çizip istediğiniz yöntemle çözdürebilirsiniz. Programın içinde hiçbir ders kitabının sorusu, metni ya da şekli yoktur; yalnızca sizin çizdiğiniz devreyi çözer.

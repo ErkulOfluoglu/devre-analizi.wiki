@@ -14,6 +14,9 @@
 - [Kaynak Dönüşümü](Kaynak-Dönüşümü)
 - [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü)
 - [Geçici Durum](Geçici-Durum)
+- [Güç ve Güç Katsayısı](Güç-ve-Güç-Katsayısı)
+- [Rezonans](Rezonans)
+- [Etkin ve Tepe Değer](Etkin-ve-Tepe-Değer)
 
 **Öğrenme**
 - [Alıştırma Modu](Alıştırma-Modu)

@@ -27,8 +27,10 @@
 | [Kaynak Dönüşümü](Kaynak-Dönüşümü) | Gerilim ⇄ akım kaynağı dönüşümleriyle sadeleştirme |
 | [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü) | Köprü gibi seri/paralele inmeyen devrelerde eşdeğer direnç |
 | [Geçici Durum](Geçici-Durum) | Anahtarlı RC/RL devrelerinde τ, x(t), τ tablosu, enerji, zaman grafiği |
+| [Güç ve Güç Katsayısı](Güç-ve-Güç-Katsayısı) | P, Q, S, cos φ, güç üçgeni, kompanzasyon kondansatörü |
+| [Rezonans](Rezonans) | f₀, Q, bant genişliği, kesim frekansları, frekans eğrisi |
 
-DC ve AC (fazör) devreler aynı yöntemlerle çözülür; AC'de program empedansları ve fazörleri de anlatır.
+DC ve AC (fazör) devreler aynı yöntemlerle çözülür; AC'de program empedansları ve fazörleri de anlatır. AC değerleri [etkin ya da tepe](Etkin-ve-Tepe-Değer) olarak girip gösterebilirsiniz.
 
 ## Bu wiki hakkında
 
