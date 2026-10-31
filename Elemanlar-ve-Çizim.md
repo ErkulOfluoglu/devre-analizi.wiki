@@ -8,15 +8,19 @@ Elemana tıklayın, çizim alanında yerine tıklayıp bırakın. Değerini değ
 | **Kondansatör** | Elektrik alanında enerji depolar. DC'de kararlı hâlde açık devre gibidir. | Kapasitans (**µF** cinsinden) |
 | **Bobin** | Manyetik alanda enerji depolar. DC'de kararlı hâlde kısa devre gibidir. | İndüktans (**mH** cinsinden) |
 | **Empedans** | AC devrede doğrudan karmaşık empedans (Z) girmek için. | `50+j30`, `10∠30` gibi |
+| **Transformatör** | İki sargılı trafo; dört uçlu. Bkz. [Transformatör](Transformatör). | İdeal ya da Kuplajlı mod |
+| **Üç fazlı yük** | R, S, T, N uçlu yıldız ya da üçgen yük. Bkz. [Üç Faz](Üç-Faz). | Bağlantı, Dengeli, empedanslar |
 | **DC gerilim kaynağı** | Sabit gerilim. (+) ucu simgede işaretlidir. | Gerilim (V) |
 | **AC gerilim kaynağı** | Sinüs biçimli gerilim. | İki giriş modu (aşağıda) |
 | **Akım kaynağı** | Sabit akım; ok akımın yönünü gösterir. Negatif değer girilebilir. | Akım (A) |
 | **AC akım kaynağı** | Sinüs biçimli akım. | İki giriş modu (aşağıda) |
+| **Üç fazlı kaynak** | R, S, T, N uçlu yıldız ya da üçgen kaynak. Bkz. [Üç Faz](Üç-Faz). | Bağlantı, hat/faz değeri, frekans, faz, sıra |
 | **Toprak (GND)** | 0 V referans noktası. Her devrede bulunmalıdır. | Parametresi yok |
 | **GKGK, GKAK, AKGK, AKAK** | Bağımlı (kontrollü) kaynaklar. | Kazanç ve kontrol eden eleman |
 | **Anahtar** | t = 0 anında kapanır (NO) ya da açılır (NC). | NO / NC seçimi |
 | **İki konumlu anahtar** | t = 0 anında 1. konumdan 2. konuma geçer. | Yalnız isim |
 | **Ölçüm probu** | Bir düğümün gerilimini ya da bir elemanın akımını gösterir; devreyi etkilemez. | Gerilim ya da akım; akımda hedef eleman |
+| **Wattmetre** | Akım ve gerilim bobiniyle etkin güç okur. Bkz. [Üç Faz](Üç-Faz). | Yalnız isim |
 
 ### AC kaynaklarda iki giriş modu
 

@@ -16,6 +16,8 @@
 - [Geçici Durum](Geçici-Durum)
 - [Güç ve Güç Katsayısı](Güç-ve-Güç-Katsayısı)
 - [Rezonans](Rezonans)
+- [Transformatör](Transformatör)
+- [Üç Faz](Üç-Faz)
 - [Etkin ve Tepe Değer](Etkin-ve-Tepe-Değer)
 
 **Öğrenme**
