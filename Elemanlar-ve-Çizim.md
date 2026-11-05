@@ -1,6 +1,6 @@
 ## Elemanlar
 
-Elemana tıklayın, çizim alanında yerine tıklayıp bırakın. Değerini değiştirmek için elemana **çift tıklayın**.
+Soldaki şeritten kategoriyi (**Pasif**, **Kaynak**, **Bağımlı**, **Anahtar**, **Ölçüm**) açın, elemana tıklayın, çizim alanında yerine tıklayıp bırakın. Değerini değiştirmek için elemana **çift tıklayın**; yanlış bir değer yazarsanız uyarı aynı pencerede, **Uygula** düğmesinin üstünde çıkar.
 
 | Eleman | Ne işe yarar? | Değer penceresinde |
 |---|---|---|
@@ -82,7 +82,7 @@ Anahtarlı bir devreyi başka bir yöntemle çözerseniz program, anahtarların 
 
 Program teli kendiliğinden **dıştan** döndürür: tel, ucun baktığı yönden çıkar ve karşı uca dışarıdan girer. Başka yönden gitmesini isterseniz çizerken **R**'ye basın.
 
-Bir telin ortasından yeni bir tel başlatabilirsiniz; orada bir bağlantı noktası oluşur. Soldaki **Tel çiz** aracı da aynı işi yapar.
+Bir telin ortasından yeni bir tel başlatabilirsiniz; orada bir bağlantı noktası oluşur. Çizim alanının altındaki araç çubuğunda bulunan **Tel çiz** düğmesi de aynı işi yapar.
 
 ### Seçmek, taşımak, döndürmek
 - **Seçmek:** Elemana tıklayın. Birden fazlası için **Ctrl** ile tıklayın ya da boş alanda fareyle sürükleyerek çerçeve çizin. **Ctrl+A** hepsini seçer.
@@ -93,8 +93,8 @@ Bir telin ortasından yeni bir tel başlatabilirsiniz; orada bir bağlantı nokt
 - **Geri al / yinele:** Ctrl+Z, Ctrl+Y.
 
 ### Görünüm
-- **Yakınlaştırma:** Ctrl + fare tekerleği, Ctrl++ / Ctrl+−, Ctrl+0 (%100). Çizim alanının üstündeki düğmeler de aynı işi yapar.
-- **Kaydırma:** **Sağ tuşa** basılı tutup sürükleyerek. Fare tekerleğine basılı tutarak ya da **Boşluk** ile sol tuşla sürükleyerek de olur. Sürüklemeden sağ tıklarsanız menü açılır.
+- **Yakınlaştırma:** fare tekerleği (farenin olduğu yere doğru), Ctrl++ / Ctrl+−, Ctrl+0 (%100). Çizim alanının altındaki düğmeler de aynı işi yapar.
+- **Kaydırma:** **Shift** + tekerlek sağa sola, **Ctrl** + tekerlek yukarı aşağı kaydırır. **Sağ tuşa** basılı tutup sürükleyerek de olur. Fare tekerleğine basılı tutarak ya da **Boşluk** ile sol tuşla sürükleyerek de olur. Sürüklemeden sağ tıklarsanız menü açılır.
 
 Bütün kısayolların listesi: [Klavye Kısayolları](Klavye-Kısayolları).
 

@@ -2,7 +2,7 @@
 
 ## Nasıl kullanılır?
 
-Yöntem listesinde **Üç Faz** seçilir; terminal seçilmez. Araç kutusunun **Kaynaklar** grubunda **Üç fazlı kaynak**, **Pasif elemanlar** grubunda **Üç fazlı yük**, **Araçlar** grubunda **Wattmetre** yer alır. Devre AC modda çözülür; devrede toprak yoksa program bir düğümü referans alır ve not düşer, akım ve güçler değişmez.
+Yöntem listesinde **Üç Faz** seçilir; terminal seçilmez. Soldaki şeritte **Kaynak** kategorisinde **Üç fazlı kaynak**, **Pasif** kategorisinde **Üç fazlı yük**, **Ölçüm** kategorisinde **Wattmetre** yer alır. Devre AC modda çözülür; devrede toprak yoksa program bir düğümü referans alır ve not düşer, akım ve güçler değişmez.
 
 ## Elemanlar
 

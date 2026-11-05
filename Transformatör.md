@@ -2,7 +2,7 @@
 
 ## Nasıl kullanılır?
 
-Araç kutusunun **Pasif elemanlar** grubundan **Transformatör**'ü yerleştirin, değerlerini çift tıklayarak girin, sağ panelden **Transformatör** yöntemini seçip **Çöz**'e basın.
+Soldaki şeritte **Pasif** kategorisinden **Transformatör**'ü yerleştirin, değerlerini çift tıklayarak girin, sağ panelden **Transformatör** yöntemini seçip **Çöz**'e basın.
 
 Elemanın dört ucu vardır: solda primer (p+, p−), sağda sekonder (s+, s−). Nokta işaretli uçlar p+ ve s+'dır.
 

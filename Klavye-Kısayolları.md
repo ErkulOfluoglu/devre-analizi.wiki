@@ -20,7 +20,7 @@
 | **Ctrl+D** | Çoğalt |
 | **Delete** | Seçilenleri sil |
 | **R** | Seçili elemanları 90° döndür; yerleştirirken elemanı döndür |
-| **Esc** | Yerleştirmeyi ya da tel çizimini iptal et, seçimi bırak |
+| **Esc** | Açık eleman listesini kapat; yerleştirmeyi ya da tel çizimini iptal et, seçimi bırak |
 | Çift tıklama | Elemanın değer penceresini aç |
 | **Ctrl** + tıklama | Seçime ekle / çıkar |
 | Boş alanda sürükleme | Çerçeveyle toplu seçim |
@@ -39,7 +39,9 @@
 
 | Kısayol | İşlev |
 |---|---|
-| **Ctrl** + fare tekerleği | Yakınlaştır / uzaklaştır (farenin olduğu yere doğru) |
+| Fare tekerleği | Yakınlaştır / uzaklaştır (farenin olduğu yere doğru) |
+| **Shift** + tekerlek | Sağa sola kaydır |
+| **Ctrl** + tekerlek | Yukarı aşağı kaydır |
 | **Ctrl++** / **Ctrl+−** | Yakınlaştır / uzaklaştır |
 | **Ctrl+0** | %100 yakınlaştırma |
 | Tekerleğe basılı sürükleme | Çizim alanını kaydır |
