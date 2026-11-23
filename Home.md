@@ -24,13 +24,14 @@
 | [Thevenin ve Norton](Thevenin-ve-Norton) | İki uç arasındaki eşdeğer devre, maksimum güç aktarımı |
 | [Süperpozisyon](Süperpozisyon) | Her kaynağın ayrı katkısı ve toplamı; farklı frekanslı AC kaynaklar |
 | [Millman](Millman) | Paralel kollu devrelerde iki düğüm arası gerilim, tek formülle |
+| [Karşıtlık](Karşıtlık) | Tek kaynaklı devrede kaynak ile ölçülen kol yer değiştirince akımın (ya da gerilimin) değişmediğini iki çözümle gösterir |
 | [Kaynak Dönüşümü](Kaynak-Dönüşümü) | Gerilim ⇄ akım kaynağı dönüşümleriyle sadeleştirme |
 | [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü) | Köprü gibi seri/paralele inmeyen devrelerde eşdeğer direnç |
 | [Geçici Durum](Geçici-Durum) | Anahtarlı RC/RL devrelerinde τ, x(t), τ tablosu, enerji, zaman grafiği |
 | [Güç ve Güç Katsayısı](Güç-ve-Güç-Katsayısı) | P, Q, S, cos φ, güç üçgeni, kompanzasyon kondansatörü |
 | [Rezonans](Rezonans) | f₀, Q, bant genişliği, kesim frekansları, frekans eğrisi |
-| [Transformatör](Transformatör) | İdeal trafo ve kuplajlı bobinler: yansıyan empedans, V₂, I₂, güç |
-| [Üç Faz](Üç-Faz) | Yıldız/üçgen, dengeli/dengesiz yük, nötr akımı, P, Q, S, Aron, kompanzasyon |
+| [Transformatör](Transformatör) | İdeal ve kuplajlı transformatörde V₁, V₂, I₁, I₂, yansıyan empedans, güç |
+| [Üç Faz](Üç-Faz) | Yıldız/üçgen bağlantı, faz ve hat büyüklükleri, nötr akımı, güç, Aron yöntemi, kompanzasyon |
 
 DC ve AC (fazör) devreler aynı yöntemlerle çözülür; AC'de program empedansları ve fazörleri de anlatır. AC değerleri [etkin ya da tepe](Etkin-ve-Tepe-Değer) olarak girip gösterebilirsiniz.
 

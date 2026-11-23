@@ -11,6 +11,7 @@
 - [Thevenin ve Norton](Thevenin-ve-Norton)
 - [Süperpozisyon](Süperpozisyon)
 - [Millman](Millman)
+- [Karşıtlık](Karşıtlık)
 - [Kaynak Dönüşümü](Kaynak-Dönüşümü)
 - [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü)
 - [Geçici Durum](Geçici-Durum)

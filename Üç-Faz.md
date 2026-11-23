@@ -1,69 +1,84 @@
-Üç fazlı devrenin hat ve faz büyüklüklerini, nötr akımını ve gücünü bulur; dengeli ve dengesiz yük, yıldız ve üçgen bağlantıları destekler.
+Üç fazlı bir kaynak ve üç fazlı bir yükten oluşan devrede faz ve hat gerilimlerini, hat ve faz akımlarını, nötr akımını ve gücü (P, Q, S, cos φ) bulur. Yük dengeli de dengesiz de olabilir; kaynak ve yük yıldız (Y) ya da üçgen (Δ) bağlanabilir. İsterseniz güç katsayısını yükseltmek için gereken **kompanzasyon kondansatörlerini** de hesaplar.
 
-## Nasıl kullanılır?
+## Devreyi nasıl kurarım?
 
-Yöntem listesinde **Üç Faz** seçilir; terminal seçilmez. Soldaki şeritte **Kaynak** kategorisinde **Üç fazlı kaynak**, **Pasif** kategorisinde **Üç fazlı yük**, **Ölçüm** kategorisinde **Wattmetre** yer alır. Devre AC modda çözülür; devrede toprak yoksa program bir düğümü referans alır ve not düşer, akım ve güçler değişmez.
+1. Soldaki şeritte **Kaynak** kategorisinden **Üç fazlı kaynak**'ı, **Pasif** kategorisinden **Üç fazlı yük**'ü yerleştirin. Kaynağın uçları sağ yanındadır, yükün uçları sol yanındadır; ikisinde de yukarıdan aşağı **R**, **S**, **T** ve **N** sırasıyla dizilidir.
+2. Kaynağın R, S, T uçlarını yükün R, S, T uçlarına tellerle bağlayın.
+3. **Nötr iletkeni istiyorsanız** (4 iletkenli devre) kaynağın **N** ucunu yükün **N** ucuna bağlayın. Bunun için ikisinin de yıldız bağlı olması gerekir. N ucu boş kalırsa devre **3 iletkenli** çalışır.
+4. **Toprak (GND)**'u yıldız kaynağın N ucuna bağlamanızı öneririz. Toprak koymazsanız program kendisi bir referans noktası seçer ve bunu bir notla söyler; akımlar ve güçler bundan etkilenmez.
+5. Kaynağa ve yüke çift tıklayıp değerlerini girin (aşağıda).
+6. Sağ panelden **Üç Faz** yöntemini seçin. Kompanzasyon isterseniz **Hedef cos φ** kutusuna hedefi yazın (ör. `0,95`); boş bırakabilirsiniz. Sonra **▶ Çöz**'e basın.
 
-## Elemanlar
+Gücü bir ölçü aleti gibi okumak isterseniz **Ölçüm** kategorisindeki **Wattmetre**'yi de kullanabilirsiniz: akım bobini (**I+** → **I−**) hatta seri, gerilim bobini (**V+**, **V−**) iki nokta arasına bağlanır.
 
-| Eleman | Uçlar | Değer penceresi ve özellikler |
-|---|---|---|
-| **Üç fazlı kaynak** | R, S, T, N | Bağlantı (Yıldız/Üçgen), Değer (Hat/Faz), Değer türü (Etkin/Tepe), Değer (V), Frekans (Hz), Faz (°), Sıra (RST/RTS). Varsayılan 380 V hat, 50 Hz, etkin. Üçgen kaynak içeride eşdeğer yıldıza çevrilir, N ucu kullanılmaz. |
-| **Üç fazlı yük** | R, S, T, N | Bağlantı, Dengeli kutusu; dengeliyse tek Z, değilse üç Z (yıldızda Z_R, Z_S, Z_T; üçgende Z_RS, Z_ST, Z_TR). Yıldız yükte N ucu bağlı değilse üç iletkenli çalışır. Üçgen yükte N kullanılmaz. Negatif direnç ve sıfır empedans kabul edilmez. |
-| **Wattmetre** | I+, I− ve V+, V− | I+, I− (akım bobini, hatta seri, kısa devre gibi) ve V+, V− (gerilim bobini, ölçülecek iki nokta, açık devre gibi). Okuma P = Re(V·I*); V = V(V+) − V(V−), I akım bobininde I+ → I−. Tek fazlı AC devrelerde de kullanılır; o zaman anlatımın sonuna "Wattmetre Okumaları" eklenir. |
+## Değer pencereleri
 
-## Formüller
+| Eleman | Girilenler |
+|---|---|
+| **Üç fazlı kaynak** | **Bağlantı:** Yıldız (Y) / Üçgen (Δ). **Değer:** Hat gerilimi / Faz gerilimi. **Değer türü:** Etkin / Tepe. **Değer (V)**, **Frekans (Hz)**, **Faz (°)** (R fazının açısı) ve **Sıra:** RST / RTS. |
+| **Üç fazlı yük** | **Bağlantı:** Yıldız (Y) / Üçgen (Δ). **Dengeli** kutusu işaretliyse tek bir **Empedans Z** girilir; işaretli değilse her kol ayrı: yıldızda **Z_R**, **Z_S**, **Z_T**, üçgende **Z_RS**, **Z_ST**, **Z_TR**. Empedanslar `30+j40` ya da `50∠53` gibi yazılır. |
 
-```
-U_h = √3 · U_f
-Yıldız yük: I_h = I_f = U_f / Z
-Üçgen yük: U_f = U_h, I_f = U_h / Z, I_h = √3 · I_f
-P = √3 · U_h · I_h · cos φ = 3 · U_f · I_f · cos φ
-Q = √3 · U_h · I_h · sin φ
-S = √3 · U_h · I_h
-Dört iletkenli yıldız: I_N = I_R + I_S + I_T
-Üç iletkenli yıldız, nötr kayması (Millman): V_N'N = Σ(V/Z) / Σ(1/Z)
-Üçgen, hat akımı: I_R = I_RS − I_TR
-Aron: P = P_A + P_B, P_A = Re(V_RS·I_R*), P_B = Re(V_TS·I_T*)
-Kompanzasyon: Q_C = P·(tan φ₁ − tan φ₂), C_Y = Q_C / (ω·U_h²), C_Δ = C_Y / 3
-```
-
-> **Not:** Fazlar V_RN = U_f∠θ, V_SN = U_f∠(θ−120°), V_TN = U_f∠(θ+120°); RTS sırasında S ve T yer değiştirir. Program sembolde V kullanır; kitaplardaki U ile aynıdır.
+- **Üçgen kaynakta** her sargının gerilimi hat gerilimine eşittir; girdiğiniz değer hat gerilimi olarak kullanılır.
+- **Üçgen bağlı** kaynakta ya da yükte **N** ucu kullanılmaz.
+- Hat ve faz gerilimi arasındaki bağ: **U_h = √3 · U_f**.
+- **Değer türü** girdiğiniz sayının etkin mi tepe mi olduğunu söyler; ayrıntılar [Etkin ve Tepe Değer](Etkin-ve-Tepe-Değer) sayfasındadır.
 
 ## Program hangi adımları anlatır?
 
-1. **Devreyi Tanıyalım**
-2. **Faz ve Hat Büyüklükleri**
-3. **Tek Faz Eşdeğeri (Dengeli Yük)** ya da **Kol Kol Çözüm (Dengesiz Yük)**
-4. **Güç**
-5. **Aron (İki Wattmetre) Yöntemi:** Yalnız üç iletkenli devrede.
-6. **Kompanzasyon:** Hedef cos φ girildiyse.
-7. **Wattmetre Okumaları:** Devrede wattmetre varsa.
-8. **Kontrol:** Elle türetilenler çözücüyle karşılaştırılır.
-9. **Sonuç**
+1. **Devreyi Tanıyalım:** Kaynak ve yükün bağlantısı, girilen gerilim, frekans, faz sırası, iletken sayısı (4: R, S, T ve nötr; 3: nötr yok) ve U_h = √3·U_f.
+2. **Faz ve Hat Büyüklükleri:** V_RN, V_SN, V_TN faz gerilimleri 120° aralıklıdır. Hat gerilimleri iki faz geriliminin farkıdır (V_RS = V_RN − V_SN …); büyüklükleri faz geriliminin √3 katıdır ve faz sırasına göre 30° öndedir ya da geridedir.
+3. Yük **dengeliyse** **Tek Faz Eşdeğeri (Dengeli Yük):** Bir faz çözülür, öteki fazlar ∓120° kaydırılarak yazılır.
+   - Yıldız yükte hat akımı faz akımına eşittir: I_h = I_f. Nötr iletkeni varsa I_N = 0'dır.
+   - Üçgen yükte her kol hat gerilimini görür; hat akımı kol akımının √3 katıdır: I_h = √3·I_f.
+4. Yük **dengesizse** **Kol Kol Çözüm (Dengesiz Yük):** Her kol ayrı çözülür.
+   - Nötrlü yıldız: her kol kendi faz gerilimini görür; nötr akımı I_N = I_R + I_S + I_T.
+   - Nötrsüz yıldız: yükün yıldız noktası kayar. Kayma gerilimi **V_N′N**, [Millman](Millman) teoremiyle bulunur; kol gerilimleri ve akımları buradan hesaplanır.
+   - Üçgen: önce kol akımları (I_RS, I_ST, I_TR), sonra KCL ile hat akımları.
+5. **Güç:** Dengeli yükte P = √3·U_h·I_h·cos φ = 3·U_f·I_f·cos φ, Q ve S de aynı biçimde; dengesiz yükte kolların güçleri toplanır. cos φ = P / S; Q > 0 ise **geri** (endüktif), Q < 0 ise **ileri** (kapasitif).
+6. **Aron (İki Wattmetre) Yöntemi** (yalnızca **3 iletkenli** devrelerde): Birinci wattmetrenin akım bobini R hattında, ikincisininki T hattında, gerilim bobinleri S hattına bağlıdır. P = P_A + P_B. Dengeli yükte cos φ = 0,5 iken wattmetrelerden biri 0 okur; φ 60°'yi geçerse biri ters (negatif) sapar. Bu bölüm için wattmetre çizmeniz gerekmez.
+7. **Kompanzasyon** (Hedef cos φ verildiyse):
+   - Q_C = P·(tan φ₁ − tan φ₂); her kola Q_C/3 düşer.
+   - Yıldız bağlı kondansatörler: C_Y = Q_C / (ω·U_h²); üçgen bağlı: C_Δ = C_Y / 3.
+   - Yeni hat akımı: I_h′ = P / (√3·U_h·cos φ₂).
+   - Bulunan kondansatörler devreye eklenip devre **yeniden çözülür**; yeni cos φ ve hat akımı doğrulanır.
+8. **Wattmetre Okumaları** (devrede wattmetre varsa): Her wattmetrenin gördüğü gerilim, akım ve okuduğu güç.
+9. **Kontrol:** Elle bulunan akımlar çözücünün sonuçlarıyla, toplam güç kaynağın verdiği güçle karşılaştırılır.
+10. **Sonuç:** Hat akımları, üçgen yükte kol akımları, nötr akımı ve güç.
 
-## Sonuçları nerede görürüm?
+Kitaplarda gerilim **U** ile de gösterilir (U_h hat, U_f faz gerilimi); program **V** kullanır ve anlatımda bunu hatırlatır.
 
-Çizimde yükün arkasında I_R, I_S, I_T (bağlıysa I_N), wattmetre yanında P görünür. **Sonuçlar** sekmesinde Hat akımları, Üçgen yükün faz akımları, Wattmetre okumaları yer alır. Güç Üçgeni kartı aynı görünümdedir.
+## Sonuçlar
 
-## Kompanzasyon
-
-Sağ panelde **Hedef cos φ** kutusu bulunur. Yalnız dengeli ve geri (endüktif) yükte uygulanır; yük ileri ya da dengesizse program sebebini yazar ve kondansatör hesaplamaz. Kondansatörler devreye eklenip yeniden çözülerek doğrulanır.
-
-## Adım adım anlatım verilemeyen devreler
-
-Hat direnci olan, birden çok yük içeren ya da aynı devrede transformatör bulunan devrelerde kısa anlatım çıkar ("Çözücü Sonuçları"); sayılar yine doğrudur. Dirençleri ve bobinleri tek tek çizilmiş üç fazlı yükler normal AC devresi olarak çözülür. Üç fazlı devrede başka yöntem seçilirse çözüm Üç Faz yöntemiyle anlatılır ve başa not düşülür. DC modda üç fazlı eleman çalışmaz, program uyarır.
+**Sonuçlar** sekmesinde değerler anlatımdaki adlarıyla bölüm bölüm sıralanır: kaynağın faz gerilimleri (V_RN …), hat gerilimleri (V_RS …), hat akımları (I_R, I_S, I_T ve varsa I_N), yükün kol gerilimleri (yıldızda V_N′N ile birlikte), üçgen yükte faz akımları ve varsa wattmetre okumaları. Sonuç panelinde ayrıca **Güç Üçgeni** kartı çıkar.
 
 ## Örnek (uydurma sayılarla)
 
-380 V hat, yıldız/yıldız, Z = 8 + j6 Ω, üç iletkenli:
-U_f = 219,4 V; I = 219,4 / 10 = 21,94 A; cos φ = 0,8 geri; P = 11,55 kW; Q = 8,664 kVAR; S = 14,44 kVA; P_A = 3,275 kW; P_B = 8,277 kW; hedef cos φ = 0,95 için Q_C = 4,867 kVAR, C_Y = 107,3 µF, C_Δ = 35,76 µF.
+400 V etkin hat gerilimli, 50 Hz yıldız kaynak; dengeli yıldız yük, her kol Z = 30 + j40 Ω; nötr bağlı:
 
-Aynı gerilimde üçgen yük, Z = 10 Ω: I_f = 38 A, I_h = 65,8 A, P = 43,32 kW.
+- U_f = 400 / √3 = 230,9 V; |Z| = 50 Ω; I_h = I_f = 230,9 / 50 = 4,619 A; I_N = 0
+- cos φ = 30 / 50 = 0,6 geri; P = √3 · 400 · 4,619 · 0,6 = 1920 W; Q = 2560 VAR; S = 3200 VA
+
+## İpuçları
+
+- Üç fazlı kaynaklı bir devrede başka bir yöntem seçseniz de çözüm Üç Faz yöntemiyle anlatılır ve bu bir notla belirtilir.
+- Kaynağın N ucunu ve yükün N ucunu ayrı ayrı toprağa bağlarsanız ikisi aynı noktaya bağlanmış olur; devre nötrlü (4 iletkenli) sayılır.
+- **Sıra** (RST / RTS) açıların işaretini değiştirir: RST'de V_RS, V_RN'den 30° öndedir; RTS'de 30° geridedir.
+- **Faz (°)** R fazının başlangıç açısıdır; sıfırdan farklıysa bütün açılar o kadar kayar.
+
+## Adım adım anlatılmayan devreler
+
+Program aşağıdaki durumlarda sebebi yazar ve çözücünün bulduğu akımları ve gücü (P, Q, S, cos φ) gösterir:
+
+- devrede birden fazla üç fazlı kaynak, birden fazla üç fazlı yük ya da hiç üç fazlı yük yoksa,
+- kaynak ve yükün dışında başka elemanlar da varsa (ör. hat empedansı),
+- devrede transformatör de varsa.
+
+Kompanzasyon yalnızca **dengeli** yükte ve adım adım anlatılabilen devrede hesaplanır. Yük ileri (kapasitif) güç katsayılıysa ya da cos φ zaten hedefe eşit veya ondan büyükse program kompanzasyon yapmaz ve sebebini söyler.
 
 ## İlgili sayfalar
 
-- [Transformatör](Transformatör)
 - [Güç ve Güç Katsayısı](Güç-ve-Güç-Katsayısı)
 - [Etkin ve Tepe Değer](Etkin-ve-Tepe-Değer)
 - [Millman](Millman)
+- [Δ–Y Dönüşümü](Üçgen-Yıldız-Dönüşümü)
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim)

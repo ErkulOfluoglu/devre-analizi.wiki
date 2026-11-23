@@ -5,7 +5,7 @@ Anahtarı t = 0 anında konum değiştiren **birinci dereceden** DC devrelerde (
 ## Devreyi nasıl kurarım?
 
 1. Devreyi DC kaynak, dirençler ve **tek bir kondansatör ya da tek bir bobin** ile çizin.
-2. Soldaki **Anahtarlar** grubundan bir **Anahtar** (kapanan/açılan) ya da **İki konumlu anahtar** ekleyin. Ayrıntılar: [Elemanlar ve Çizim](Elemanlar-ve-Çizim#anahtarlar).
+2. Soldaki şeritte **Anahtar** kategorisinden bir **Anahtar** (kapanan/açılan) ya da **İki konumlu anahtar** ekleyin. Ayrıntılar: [Elemanlar ve Çizim](Elemanlar-ve-Çizim#anahtarlar).
 3. Sağ panelden **Geçici Durum (Anahtar)** yöntemini seçip **Çöz**'e basın.
 
 ## Program hangi adımları anlatır?

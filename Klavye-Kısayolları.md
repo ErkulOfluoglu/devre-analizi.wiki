@@ -20,8 +20,9 @@
 | **Ctrl+D** | Çoğalt |
 | **Delete** | Seçilenleri sil |
 | **R** | Seçili elemanları 90° döndür; yerleştirirken elemanı döndür |
-| **Esc** | Açık eleman listesini kapat; yerleştirmeyi ya da tel çizimini iptal et, seçimi bırak |
+| **Esc** | Açık eleman listesini kapat, yerleştirmeyi ya da tel çizimini iptal et, seçimi bırak |
 | Çift tıklama | Elemanın değer penceresini aç |
+| Sağ tıklama | Eleman menüsünü aç (döndür, değer düzenle, kopyala, sil…); yerleştirirken vazgeç |
 | **Ctrl** + tıklama | Seçime ekle / çıkar |
 | Boş alanda sürükleme | Çerçeveyle toplu seçim |
 
@@ -40,8 +41,8 @@
 | Kısayol | İşlev |
 |---|---|
 | Fare tekerleği | Yakınlaştır / uzaklaştır (farenin olduğu yere doğru) |
-| **Shift** + tekerlek | Sağa sola kaydır |
-| **Ctrl** + tekerlek | Yukarı aşağı kaydır |
+| **Shift** + fare tekerleği | Çizim alanını yatay kaydır |
+| **Ctrl** + fare tekerleği | Çizim alanını dikey kaydır |
 | **Ctrl++** / **Ctrl+−** | Yakınlaştır / uzaklaştır |
 | **Ctrl+0** | %100 yakınlaştırma |
 | Tekerleğe basılı sürükleme | Çizim alanını kaydır |
@@ -56,7 +57,7 @@
 | **←** / **→** | Tanıtım sayfaları arasında gezin |
 | **Enter** | Alıştırma cevabını kontrol et; yapay zekâya soruyu gönder |
 
-Program içinde **?** düğmesinden de kısayol listesini açabilirsiniz.
+Program içinde **?** düğmesine basıp **Kısayollar**'ı seçerek de bu listeyi açabilirsiniz.
 
 ## İlgili sayfalar
 

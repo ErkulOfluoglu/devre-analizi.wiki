@@ -1,74 +1,81 @@
-İki sargılı bir transformatörün gerilim, akım ve güç değerlerini bulur. İki model vardır: **ideal transformatör** (yalnız dönüştürme oranı) ve **kuplajlı bobinler** (L₁, L₂ ve ortak endüktans M).
+İki sargılı bir transformatör bulunan AC devrede primer ve sekonder gerilimlerini (V₁, V₂), akımlarını (I₁, I₂) ve gücü bulur. Transformatör **ideal** (yalnızca dönüştürme oranıyla) ya da **kuplajlı** (iki bobin ve aralarındaki ortak endüktansla) olabilir.
 
-## Nasıl kullanılır?
+## Devreyi nasıl kurarım?
 
-Soldaki şeritte **Pasif** kategorisinden **Transformatör**'ü yerleştirin, değerlerini çift tıklayarak girin, sağ panelden **Transformatör** yöntemini seçip **Çöz**'e basın.
+1. Soldaki şeritte **Pasif** kategorisinden **Transformatör**'ü seçip çizim alanına yerleştirin. Simgenin dört ucu vardır: solda **primer** (üstte **p+**, altta **p−**), sağda **sekonder** (üstte **s+**, altta **s−**). Noktalar p+ ve s+ uçlarındadır.
+2. Primer tarafa AC kaynağı ve varsa kaynağın seri elemanlarını, sekonder tarafa yükü bağlayın.
+3. **Toprak (GND)**'u primerin alt ucuna (p−) bağlayın. Sekondere ayrıca toprak koymanız gerekmez; sekonder toprağa bağlı değilse program sekonder gerilimlerini s− ucuna göre verir ve bunu bir notla belirtir.
+4. Transformatöre çift tıklayıp türünü ve değerlerini girin (aşağıda).
+5. Sağ panelden **Transformatör** yöntemini seçip **▶ Çöz**'e basın.
 
-Elemanın dört ucu vardır: solda primer (p+, p−), sağda sekonder (s+, s−). Nokta işaretli uçlar p+ ve s+'dır.
+## Değer penceresi
 
-| Mod | Girilen değerler |
+**Mod** satırından **İdeal** ya da **Kuplajlı** seçilir. Pencerenin altında "Nokta işaretli uçlar aynı anda pozitiftir." hatırlatması bulunur.
+
+| Mod | Girilenler |
 |---|---|
-| **İdeal** | Oran a = N₂/N₁ ya da sarım sayıları N₁ ve N₂ |
-| **Kuplajlı** | L₁, L₂ ve k (0 < k ≤ 1) ya da M |
+| **İdeal** | **Giriş türü: Oran** seçiliyse **Oran a = N₂/N₁**; **Sarım sayısı** seçiliyse **Primer sarım sayısı (N₁)** ve **Sekonder sarım sayısı (N₂)**. Simgenin altında oran "1 : 2" ya da "100 : 200" gibi yazar. |
+| **Kuplajlı** | **L₁ (mH)** ve **L₂ (mH)**, sonra **Kuplaj parametresi** olarak ya **k** (**Kuplaj katsayısı k**, 0 < k ≤ 1) ya da **M** (**Ortak endüktans M (mH)**). M, √(L₁·L₂) değerini aşamaz. Simgenin altında "k = 0,5" gibi yazar. |
 
-Sekonder devreye toprakla bağlı olmak zorunda değildir. Yüzen sekonder, çözüm sırasında kendiliğinden referansa bağlanır; bu yalnız hesap içindir ve sonuçları değiştirmez.
+> **Oranın yönüne dikkat:** Program dönüştürme oranını **a = N₂/N₁** (sekonder / primer) olarak kullanır. Böylece **a > 1** yükseltici, **a < 1** alçaltıcı transformatördür. Bazı kaynaklar oranı ters (N₁/N₂) tanımlar; sorudaki tanıma göre değeri çevirmeniz gerekebilir.
 
-## İdeal transformatör
+## Program hangi adımları anlatır?
 
-```
-a = N₂ / N₁
-V₂ = a·V₁        I₂ = I₁ / a
-Z₁ = Z₂ / a²     (primere yansıyan empedans)
-```
+### İdeal transformatör
 
-I₁ p+ ucundan girer, I₂ s+ ucundan çıkar. Program hangi adımları anlatır?
-
-1. **Devreyi Tanıyalım**
-2. **Dönüştürme Oranı**
-3. **Yansıyan Empedans:** Sekonderdeki yük primere taşınır.
-4. **Primere İndirgenmiş Devre:** I₁ bulunur.
-5. **Primer Gerilimi**
-6. **Sekonder Değerleri:** V₂ ve I₂
-7. **Güç:** Giren güç, çıkan güce eşittir.
-8. **Kontrol:** Elle türetilen değerler çözücünün sonucuyla karşılaştırılır.
+1. **Devreyi Tanıyalım:** Kaynak, elemanlar, transformatörün uçları ve oranı; değerlerin etkin mi tepe mi olduğu.
+2. **Empedanslar ve Fazörler** (devrede kondansatör, bobin ya da empedans varsa).
+3. **Dönüştürme Oranı:** a = N₂/N₁, V₂ = a·V₁, I₁ = a·I₂. Transformatörün yükseltici mi alçaltıcı mı olduğu; gücün korunduğu.
+4. **Yansıyan Empedans:** Sekonderdeki yük tek bir empedansa (Z₂) indirgenir ve primere yansıtılır: **Z₁ = Z₂ / a²**.
+5. **Primere İndirgenmiş Devre:** Transformatör devreden çıkar; kaynak, primerdeki elemanlar ve Z₁ kalır. Kaynak akımı I₁ bulunur. Kaynağın seri direnci ve yük direnç ise en büyük güç aktarımı için gereken oran da bir notla verilir.
+6. **Primer Gerilimi** ve **Sekonder Değerleri:** V₁, sonra V₂ = a·V₁ ve I₂.
+7. **Güç:** Kaynağın verdiği güç; ideal transformatör güç harcamadığı için P₁ = P₂.
+8. **Kontrol:** Elle bulunan değerler çözücünün sonuçlarıyla karşılaştırılır ve ✓ ile gösterilir.
 9. **Sonuç**
 
-## Kuplajlı bobinler
+### Kuplajlı transformatör
 
-```
-M = k·√(L₁·L₂)
-(Z_seri + jωL₁)·I₁ + jωM·I₂ = E
-jωM·I₁ + (Z_yük + jωL₂)·I₂ = 0
-```
+1. **Devreyi Tanıyalım**
+2. **Empedanslar ve Fazörler:** Bobinlerin ve öteki elemanların empedansları.
+3. **Ortak Endüktans:** M = k·√(L₁·L₂) ve jωM.
+4. **Nokta Kuralı:** Akımların nokta uçlarına göre yönü ve karşılıklı gerilimin işareti.
+5. **Çevre Denklemleri:** Primer ve sekonder için birer KVL denklemi.
+6. **Çözüm:** İki bilinmeyenli denklem takımı Cramer kuralıyla çözülür.
+7. **Eleman Gerilim ve Akımları**
+8. **Güç:** Sargılar kayıpsız olduğundan primerden giren aktif güç sekondere geçer.
+9. **Kontrol** ve **Sonuç**
 
-I₁ p+ ucundan, I₂ s+ ucundan girer. Program **Ortak Endüktans**, **Nokta Kuralı**, **Çevre Denklemleri**, **Çözüm**, **Eleman Gerilim ve Akımları**, **Güç**, **Kontrol** adımlarını anlatır. Bu modda frekans gerekir.
-
-## Devre bu kalıba uymazsa
-
-Adım adım anlatım için devrede bir transformatör ve primer tarafta tek bir AC gerilim kaynağı bulunmalıdır. Devre bu kalıba girmiyorsa program sebebini yazar ve **Çözücü Sonuçları** bölümünde değerleri verir; sayılar yine doğrudur.
-
-## Başka yöntem seçilirse
-
-Trafolu devrede başka bir yöntem seçilirse çözüm Transformatör yöntemiyle anlatılır ve başa bu yönde bir not düşülür.
-
-**Thevenin** ya da **Norton** seçip iki uç belirtirseniz, anlatımın sonuna **Thevenin Eşdeğeri** ya da **Norton Eşdeğeri** bölümü eklenir: V<sub>th</sub> uçlar açıkken ölçülen gerilimdir; Z<sub>th</sub>, bağımsız kaynaklar sıfırlanıp uçlara 1 A test akımı uygulanarak bulunur.
+**Sonuçlar** sekmesinde düğüm gerilimleri ve eleman akımları tablo hâlindedir.
 
 ## Örnek (uydurma sayılarla)
 
-100 V kaynak, primerde seri 10 Ω, a = 0,5, sekonderde 10 Ω yük:
+10 V etkin kaynak, 25 Ω seri direnç; ideal transformatör a = 2 (1 : 2); sekonderde 100 Ω yük:
 
-```
-Z₁ = 10 / 0,5² = 40 Ω
-I₁ = 100 / (10 + 40) = 2 A
-V₁ = 2 · 40 = 80 V
-V₂ = 0,5 · 80 = 40 V
-I₂ = 2 / 0,5 = 4 A
-```
+- Z₁ = 100 / 2² = 25 Ω; Z_top = 25 + 25 = 50 Ω; I₁ = 10 / 50 = 0,2 A
+- V₁ = 0,2 · 25 = 5 V; V₂ = 2 · 5 = 10 V; I₂ = 0,2 / 2 = 0,1 A
+- Yükün gücü 10 · 0,1 = 1 W. Burada Z₁ kaynağın seri direncine eşit olduğu için yüke en büyük güç aktarılır.
 
-Thevenin örneği: 100 V kaynak, a = 2, sekonderden seri 10 Ω ve uçlara paralel 10 Ω. V₂ = 200 V olur; uçlardan bakınca V<sub>th</sub> = 100 V, Z<sub>th</sub> = 5 Ω.
+## İpuçları
+
+- Transformatörlü bir devrede başka bir yöntem seçseniz de çözüm Transformatör yöntemiyle anlatılır ve bu bir notla belirtilir.
+- **Thevenin Eşdeğeri** ya da **Norton Eşdeğeri** seçip **+ terminal** / **− terminal** uçlarını verirseniz anlatımın sonuna o uçlardan bakılan eşdeğer de eklenir; transformatör devrenin bir parçası olarak hesaba katılır.
+- Kuplajlı modda k = 1 en sıkı bağlantıdır; k küçüldükçe bir bobinin akısının daha azı öbürüne ulaşır.
+
+## Uygulanamadığında
+
+- **DC devrede ya da AC kaynak yoksa:** Transformatör DC'de gerilim aktarmaz. Program bunu bir notla söyler, sargıları açık devre sayar ve kalan devreyi çözer.
+- **Adım adım anlatım verilemeyen devreler:** Program sebebini yazar ve çözücünün bulduğu V₁, V₂, I₁, I₂ değerlerini ve gücü gösterir. Ayrıntılı anlatım şu durumlarda verilmez:
+  - devrede birden fazla transformatör, bağımlı kaynak ya da akım kaynağı varsa,
+  - tek bir AC gerilim kaynağı yoksa (birden çok kaynak ya da ek bir DC kaynak varsa),
+  - kaynak sekonder taraftaysa,
+  - primer ya da sekonder taraf seri/paralel birleştirmelerle tek bir empedansa indirgenemiyorsa,
+  - primer sargıya paralel bir kol varsa,
+  - primer ve sekonder taraf transformatörün dışında da (toprak dışında bir yoldan) birbirine bağlıysa.
+- Transformatörlü devrelerde **Geçici Durum** yöntemi uygulanmaz.
 
 ## İlgili sayfalar
 
+- [Elemanlar ve Çizim](Elemanlar-ve-Çizim)
 - [Thevenin ve Norton](Thevenin-ve-Norton)
 - [Güç ve Güç Katsayısı](Güç-ve-Güç-Katsayısı)
-- [Üç Faz](Üç-Faz)
+- [Etkin ve Tepe Değer](Etkin-ve-Tepe-Değer)

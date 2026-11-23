@@ -1,6 +1,6 @@
 İki ana düğüm arasına paralel bağlı kollardan oluşan devrelerde, bu iki düğüm arasındaki gerilimi **tek formülle** bulan yöntemdir. Denklem sistemi çözmeye gerek kalmaz.
 
-![Millman teoremi anlatımı](https://github.com/ErkulOfluoglu/devre-analizi/raw/main/docs/ekran/08-millman.png)
+![Koyu temada Millman teoremi anlatımı](https://github.com/ErkulOfluoglu/devre-analizi/raw/main/docs/ekran/08-millman.png)
 
 ## Ne zaman kullanılır?
 

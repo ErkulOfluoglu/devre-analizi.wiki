@@ -1,6 +1,12 @@
 ## Elemanlar
 
-Soldaki şeritten kategoriyi (**Pasif**, **Kaynak**, **Bağımlı**, **Anahtar**, **Ölçüm**) açın, elemana tıklayın, çizim alanında yerine tıklayıp bırakın. Değerini değiştirmek için elemana **çift tıklayın**; yanlış bir değer yazarsanız uyarı aynı pencerede, **Uygula** düğmesinin üstünde çıkar.
+Soldaki şeritten bir kategori seçin (**Pasif**, **Kaynak**, **Bağımlı**, **Anahtar**, **Ölçüm**), açılan listeden elemana tıklayın. Eleman fareyi izler; çizim alanında yerine tıklayıp bırakın (**R** döndürür, **Esc** ya da sağ tık vazgeçer). Değerini değiştirmek için elemana **çift tıklayın**.
+
+- **Pasif:** Direnç, Kondansatör, Bobin, Empedans, Transformatör, Üç fazlı yük
+- **Kaynak:** DC gerilim kaynağı, AC gerilim kaynağı, Akım kaynağı, AC akım kaynağı, Üç fazlı kaynak, Toprak (GND)
+- **Bağımlı:** GKGK, GKAK, AKGK, AKAK
+- **Anahtar:** Anahtar, İki konumlu anahtar
+- **Ölçüm:** Ölçüm probu, Wattmetre
 
 | Eleman | Ne işe yarar? | Değer penceresinde |
 |---|---|---|
@@ -8,19 +14,19 @@ Soldaki şeritten kategoriyi (**Pasif**, **Kaynak**, **Bağımlı**, **Anahtar**
 | **Kondansatör** | Elektrik alanında enerji depolar. DC'de kararlı hâlde açık devre gibidir. | Kapasitans (**µF** cinsinden) |
 | **Bobin** | Manyetik alanda enerji depolar. DC'de kararlı hâlde kısa devre gibidir. | İndüktans (**mH** cinsinden) |
 | **Empedans** | AC devrede doğrudan karmaşık empedans (Z) girmek için. | `50+j30`, `10∠30` gibi |
-| **Transformatör** | İki sargılı trafo; dört uçlu. Bkz. [Transformatör](Transformatör). | İdeal ya da Kuplajlı mod |
-| **Üç fazlı yük** | R, S, T, N uçlu yıldız ya da üçgen yük. Bkz. [Üç Faz](Üç-Faz). | Bağlantı, Dengeli, empedanslar |
 | **DC gerilim kaynağı** | Sabit gerilim. (+) ucu simgede işaretlidir. | Gerilim (V) |
 | **AC gerilim kaynağı** | Sinüs biçimli gerilim. | İki giriş modu (aşağıda) |
 | **Akım kaynağı** | Sabit akım; ok akımın yönünü gösterir. Negatif değer girilebilir. | Akım (A) |
 | **AC akım kaynağı** | Sinüs biçimli akım. | İki giriş modu (aşağıda) |
-| **Üç fazlı kaynak** | R, S, T, N uçlu yıldız ya da üçgen kaynak. Bkz. [Üç Faz](Üç-Faz). | Bağlantı, hat/faz değeri, frekans, faz, sıra |
 | **Toprak (GND)** | 0 V referans noktası. Her devrede bulunmalıdır. | Parametresi yok |
 | **GKGK, GKAK, AKGK, AKAK** | Bağımlı (kontrollü) kaynaklar. | Kazanç ve kontrol eden eleman |
 | **Anahtar** | t = 0 anında kapanır (NO) ya da açılır (NC). | NO / NC seçimi |
 | **İki konumlu anahtar** | t = 0 anında 1. konumdan 2. konuma geçer. | Yalnız isim |
 | **Ölçüm probu** | Bir düğümün gerilimini ya da bir elemanın akımını gösterir; devreyi etkilemez. | Gerilim ya da akım; akımda hedef eleman |
-| **Wattmetre** | Akım ve gerilim bobiniyle etkin güç okur. Bkz. [Üç Faz](Üç-Faz). | Yalnız isim |
+| **Transformatör** | İdeal ya da kuplajlı iki sargı; AC devrelerde. Bkz. [Transformatör](Transformatör). | İdeal: oran ya da sarım sayıları; Kuplajlı: L₁, L₂ ve k ya da M |
+| **Üç fazlı kaynak** | R, S, T ve N uçlu üç fazlı gerilim kaynağı. Bkz. [Üç Faz](Üç-Faz). | Yıldız / üçgen, hat / faz gerilimi, değer, frekans, faz, sıra |
+| **Üç fazlı yük** | Üç empedanslı yük. Bkz. [Üç Faz](Üç-Faz). | Yıldız / üçgen, dengeli ya da her kol ayrı empedans |
+| **Wattmetre** | Akım bobini hatta seri, gerilim bobini iki nokta arasına bağlanır; aktif gücü okur. | Yalnız isim |
 
 ### AC kaynaklarda iki giriş modu
 
@@ -90,17 +96,17 @@ Bir telin ortasından yeni bir tel başlatabilirsiniz; orada bir bağlantı nokt
 - **Döndürmek:** **R** seçili elemanları 90° döndürür. Döndürülen elemanların yazıları hep düz okunur.
 - **Kopyala / kes / yapıştır / çoğalt:** Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+D.
 - **Silmek:** **Delete**.
-- **Geri al / yinele:** Ctrl+Z, Ctrl+Y.
+- **Geri al / yinele:** Ctrl+Z, Ctrl+Y (ya da Ctrl+Shift+Z).
 
 ### Görünüm
-- **Yakınlaştırma:** fare tekerleği (farenin olduğu yere doğru), Ctrl++ / Ctrl+−, Ctrl+0 (%100). Çizim alanının altındaki düğmeler de aynı işi yapar.
-- **Kaydırma:** **Shift** + tekerlek sağa sola, **Ctrl** + tekerlek yukarı aşağı kaydırır. **Sağ tuşa** basılı tutup sürükleyerek de olur. Fare tekerleğine basılı tutarak ya da **Boşluk** ile sol tuşla sürükleyerek de olur. Sürüklemeden sağ tıklarsanız menü açılır.
+- **Yakınlaştırma:** Fare tekerleği (farenin olduğu yere doğru), Ctrl++ / Ctrl+−, Ctrl+0 (%100). Çizim alanının altındaki araç çubuğundaki düğmeler de aynı işi yapar; **Sığdır** düğmesi devrenin tamamını gösterir.
+- **Kaydırma:** **Sağ tuşa** basılı tutup sürükleyerek. Fare tekerleğine basılı tutarak ya da **Boşluk** ile sol tuşla sürükleyerek de olur. **Shift** + tekerlek yatay, **Ctrl** + tekerlek dikey kaydırır. Sürüklemeden sağ tıklarsanız menü açılır.
 
 Bütün kısayolların listesi: [Klavye Kısayolları](Klavye-Kısayolları).
 
 ## Toprak (GND) neden gerekli?
 
-Gerilim iki nokta arasındaki farktır; programın her düğüme bir gerilim yazabilmesi için 0 V kabul edilen bir referans gerekir. Toprağın bağlı olduğu düğüm **Düğüm 0** olur. Toprak eklemeden **Çöz**'e basarsanız program sizi uyarır ve devam edip etmeyeceğinizi sorar. Doğru sonuç için toprak ekleyin.
+Gerilim iki nokta arasındaki farktır; programın her düğüme bir gerilim yazabilmesi için 0 V kabul edilen bir referans gerekir. Toprağın bağlı olduğu düğüm **Düğüm 0** olur. Toprak, şeritteki **Kaynak** listesindedir. Toprak eklemeden **Çöz**'e basarsanız sağ panelde bir uyarı çıkar. Doğru sonuç için toprak ekleyin.
 
 ## İlgili sayfalar
 
